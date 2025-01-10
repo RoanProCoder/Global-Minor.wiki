@@ -1,6 +1,6 @@
 # About me
 
-My name is Roan Steyn and I am currently 21. I am currently studying at Belgium Itvirsity where I have been accepted to complete my last theoretical semester in Europe as part of the Global Minor Program also called the Global Acting in IT. I have decided to join this global minor program to grow as a person professionally, culturally and personally. I also wanted to experience different learning environments than the way I'm used to in South Africa.
+My name is Roan Steyn and I am currently 21. I am currently studying at Belgium Itvirsity specializing in software Engineering where I have been accepted to complete my last theoretical semester in Europe as part of the Global Minor Program also called the Global Acting in IT. I have decided to join this global minor program to grow as a person professionally, culturally and personally. I also wanted to experience different learning environments than the way I'm used to in South Africa. My hobbies include playing chess and playing real time strategy games like Age of Empires.
 ![image](https://github.com/user-attachments/assets/d4c945f2-b126-422a-b91b-2d25ae738ab1)
 
 # personal goals
@@ -17,12 +17,9 @@ My name is Roan Steyn and I am currently 21. I am currently studying at Belgium 
 - Get use to changing routines.
 
 
-
-
 # Personal Learning Goals
 - Learn to present in front of people.
 - Gain more experience in IOT and AI.
 - Learn to work with multi-cultural groups.
-- 
 
 
